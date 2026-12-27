@@ -1,0 +1,8 @@
+{
+  "name": "Remix DropZone",
+  "description": "3D third-person battle royale shooter with medium graphics, weapons, AI bots, shrinking safe zone, gloo walls, and medkits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
